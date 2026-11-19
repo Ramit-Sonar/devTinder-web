@@ -108,6 +108,9 @@ const EditProfile = ({ user }) => {
                 .map((skill) => skill.trim())
                 .filter(Boolean),
         };
+        if (!updatedData.gender) {
+            delete updatedData.gender;
+        }
 
         try {
             setSaving(true);
@@ -307,8 +310,8 @@ const EditProfile = ({ user }) => {
                                                             setSuccess("");
                                                         }}
                                                         className={`flex w-full items-center justify-between rounded-lg px-3 py-3 text-left text-sm capitalize transition hover:bg-base-200 ${formData.gender === gender
-                                                                ? "bg-primary/10 font-semibold text-primary"
-                                                                : ""
+                                                            ? "bg-primary/10 font-semibold text-primary"
+                                                            : ""
                                                             }`}
                                                     >
                                                         {gender}

@@ -25,7 +25,7 @@ const Login = () => {
         }
       );
       dispatch(addUser(res.data.data)) //store user data in appStore
-      navigate("/feed");
+      navigate("/feed", { replace: true });
     } catch (err) {
       setError(err.response?.data || "Something went Wrong")
       console.error(err);
