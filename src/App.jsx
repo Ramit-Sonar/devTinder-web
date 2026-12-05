@@ -9,7 +9,7 @@ import Feed from "./components/Feed";
 import Profile from "./components/Profile";
 import PrivateRoute from "./components/PrivateRoute";
 import PublicRoute from "./components/PublicRoute";
-import Connections from "./components/connections";
+import Connections from "./components/Connections";
 import Requests from "./components/Requests";
 
 function App() {
